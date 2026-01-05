@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Vintage TV App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Link to custom CSS styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <!-- App title with emoji -->
+    <h1 class="app-title">Vintage TV</h1>
+
+    <section class="tv-wrapper">
+      <!-- The TV container with PNG frame background -->
+      <div class="tv">
+        <!-- The screen area where content shows -->
+        <div class="tv-screen">
+          <!-- Static overlay for channel switching effect -->
+          <div id="static-overlay" class="static hidden"></div>
+          <!-- Container for channel media and text -->
+          <div id="channel-content" class="channel-content">
+            <!-- Image for GIFs -->
+            <img id="channel-media" class="channel-media hidden" alt="Channel Media" />
+            <!-- Video for MP4s -->
+            <video id="channel-video" class="channel-media hidden" controls muted></video>
+          </div>
+        </div>
+        <!-- TV controls below the screen -->
+        <div class="tv-controls">
+          <button id="power-btn" class="btn power-btn">Power</button>
+          <div class="dial-group">
+            <button id="prev-channel" class="btn small-btn">◀</button>
+            <span id="channel-indicator" class="channel-indicator">1</span>
+            <button id="next-channel" class="btn small-btn">▶</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Channel info displayed below the TV -->
+      <div class="channel-info">
+        <h2 id="channel-name">Channel 1: Retro News</h2>
+        <p id="channel-text">
+          Breaking: Colour TV is the future! (1972 edition)
+        </p>
+      </div>
+    </section>
+
+    <!-- Instructions section -->
+    <section class="info">
+      <h2>How it works</h2>
+      <p>
+        Use the channel buttons to switch between different channels.
+        Each channel is loaded dynamically from a Node.js back-end.
+      </p>
+    </section>
+  </main>
+
+  <!-- Load the JavaScript for interactivity -->
+  <script src="script.js"></script>
+</body>
+</html>
